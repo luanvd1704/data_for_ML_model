@@ -1,0 +1,8 @@
+{
+    "api_key": "hISmRkUzEcJigCEnKkOWWlvz0LXiIyRJZZDGMYAACHj2jWaONUerMW1mjlQuaQD5CCVDsQuvh9khkiRynJ3JVzVJ6XkD-eMYLE0itZJ0xsZLQS2ntS0YPM1TXIWVs4JM",
+    "symbols": ["HPG"],
+    "start_date": "2022-01-01",
+    "data_folder": "../data/processed/",
+    "price_unit": "VND",
+    "fill_missing_ato_atc": null
+}

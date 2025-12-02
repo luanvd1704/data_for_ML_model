@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\china_hrc_price.csv\")",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(timeout /t 10)",
+      "Bash(powershell -Command:*)",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\nul\")",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\test_historical_api.py\")",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\test_events.csv\")",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\debug_quarterly.py\")",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\analyze_features.py\")",
+      "Bash(del \"c:\\Users\\duylu\\OneDrive\\Desktop\\Dư liệu dựng model\\vnstockhd.csv\")",
+      "Bash(del:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
